@@ -1,0 +1,502 @@
+[
+  {
+    "company": "deepseek-co",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 88, client kept 71, dropped 17"
+  },
+  {
+    "company": "deepseek-co",
+    "metric": "wikipedia_en_pageviews",
+    "note": ""
+  },
+  {
+    "company": "deepseek-co",
+    "metric": "github_stars_total",
+    "note": "47 non-fork repos"
+  },
+  {
+    "company": "deepseek-co",
+    "metric": "hf_model_downloads_30d",
+    "note": "107 models; rolling 30-day window, not the calendar month"
+  },
+  {
+    "company": "deepseek-co",
+    "metric": "usd_pricing_published",
+    "note": "USD price found in visible page text"
+  },
+  {
+    "company": "moonshot",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 2, client kept 2, dropped 0; alias is a common word or product name; value is an upper bound"
+  },
+  {
+    "company": "moonshot",
+    "metric": "wikipedia_en_pageviews",
+    "note": ""
+  },
+  {
+    "company": "moonshot",
+    "metric": "github_stars_total",
+    "note": "44 non-fork repos"
+  },
+  {
+    "company": "moonshot",
+    "metric": "hf_model_downloads_30d",
+    "note": "20 models; rolling 30-day window, not the calendar month"
+  },
+  {
+    "company": "moonshot",
+    "metric": "usd_pricing_published",
+    "note": "prices found on the page, none in USD"
+  },
+  {
+    "company": "zhipu",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 1, client kept 1, dropped 0"
+  },
+  {
+    "company": "zhipu",
+    "metric": "wikipedia_en_pageviews",
+    "note": "article title resolved to \"Z.ai\""
+  },
+  {
+    "company": "zhipu",
+    "metric": "github_stars_total",
+    "note": "53 non-fork repos"
+  },
+  {
+    "company": "zhipu",
+    "metric": "hf_model_downloads_30d",
+    "note": "154 models; rolling 30-day window, not the calendar month"
+  },
+  {
+    "company": "zhipu",
+    "metric": "usd_pricing_published",
+    "note": "USD price found only in embedded JSON/markup"
+  },
+  {
+    "company": "minimax-co",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 20, client kept 15, dropped 5; alias is a common word or product name; value is an upper bound"
+  },
+  {
+    "company": "minimax-co",
+    "metric": "wikipedia_en_pageviews",
+    "note": "article title resolved to \"MiniMax Group\""
+  },
+  {
+    "company": "minimax-co",
+    "metric": "github_stars_total",
+    "note": "43 non-fork repos"
+  },
+  {
+    "company": "minimax-co",
+    "metric": "hf_model_downloads_30d",
+    "note": "24 models; rolling 30-day window, not the calendar month"
+  },
+  {
+    "company": "minimax-co",
+    "metric": "usd_pricing_published",
+    "note": "USD price found in visible page text"
+  },
+  {
+    "company": "sensetime",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 0, client kept 0, dropped 0"
+  },
+  {
+    "company": "sensetime",
+    "metric": "wikipedia_en_pageviews",
+    "note": ""
+  },
+  {
+    "company": "sensetime",
+    "metric": "github_stars_total",
+    "note": "1 non-fork repos; entity mapping not verified"
+  },
+  {
+    "company": "sensetime",
+    "metric": "hf_model_downloads_30d",
+    "note": "5 models; rolling 30-day window, not the calendar month"
+  },
+  {
+    "company": "sensetime",
+    "metric": "usd_pricing_published",
+    "note": "no official pricing page identified"
+  },
+  {
+    "company": "unitree",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 6, client kept 6, dropped 0"
+  },
+  {
+    "company": "unitree",
+    "metric": "wikipedia_en_pageviews",
+    "note": ""
+  },
+  {
+    "company": "unitree",
+    "metric": "github_stars_total",
+    "note": "61 non-fork repos"
+  },
+  {
+    "company": "unitree",
+    "metric": "hf_model_downloads_30d",
+    "note": "no official Hugging Face org"
+  },
+  {
+    "company": "unitree",
+    "metric": "usd_pricing_published",
+    "note": "no prices of any currency in server HTML; page is script-rendered, cannot confirm"
+  },
+  {
+    "company": "dji",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 6, client kept 4, dropped 2"
+  },
+  {
+    "company": "dji",
+    "metric": "wikipedia_en_pageviews",
+    "note": ""
+  },
+  {
+    "company": "dji",
+    "metric": "github_stars_total",
+    "note": "51 non-fork repos; org covers only part of the company"
+  },
+  {
+    "company": "dji",
+    "metric": "hf_model_downloads_30d",
+    "note": "no official Hugging Face org"
+  },
+  {
+    "company": "dji",
+    "metric": "usd_pricing_published",
+    "note": "USD price found in visible page text"
+  },
+  {
+    "company": "mthreads",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 2, client kept 1, dropped 1"
+  },
+  {
+    "company": "mthreads",
+    "metric": "wikipedia_en_pageviews",
+    "note": ""
+  },
+  {
+    "company": "mthreads",
+    "metric": "github_stars_total",
+    "note": "54 non-fork repos"
+  },
+  {
+    "company": "mthreads",
+    "metric": "hf_model_downloads_30d",
+    "note": "1 models; rolling 30-day window, not the calendar month"
+  },
+  {
+    "company": "mthreads",
+    "metric": "usd_pricing_published",
+    "note": "no official pricing page identified"
+  },
+  {
+    "company": "xfusion",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 0, client kept 0, dropped 0"
+  },
+  {
+    "company": "xfusion",
+    "metric": "wikipedia_en_pageviews",
+    "note": "no English Wikipedia article found"
+  },
+  {
+    "company": "xfusion",
+    "metric": "github_stars_total",
+    "note": "no verified GitHub org"
+  },
+  {
+    "company": "xfusion",
+    "metric": "hf_model_downloads_30d",
+    "note": "no official Hugging Face org"
+  },
+  {
+    "company": "xfusion",
+    "metric": "usd_pricing_published",
+    "note": "no official pricing page identified"
+  },
+  {
+    "company": "tencent",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 22, client kept 22, dropped 0"
+  },
+  {
+    "company": "tencent",
+    "metric": "wikipedia_en_pageviews",
+    "note": ""
+  },
+  {
+    "company": "tencent",
+    "metric": "github_stars_total",
+    "note": "330 non-fork repos"
+  },
+  {
+    "company": "tencent",
+    "metric": "hf_model_downloads_30d",
+    "note": "276 models; rolling 30-day window, not the calendar month"
+  },
+  {
+    "company": "tencent",
+    "metric": "usd_pricing_published",
+    "note": "no prices of any currency in server HTML; page is script-rendered, cannot confirm"
+  },
+  {
+    "company": "bytedance",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 4, client kept 3, dropped 1"
+  },
+  {
+    "company": "bytedance",
+    "metric": "wikipedia_en_pageviews",
+    "note": ""
+  },
+  {
+    "company": "bytedance",
+    "metric": "github_stars_total",
+    "note": "391 non-fork repos"
+  },
+  {
+    "company": "bytedance",
+    "metric": "hf_model_downloads_30d",
+    "note": "57 models; rolling 30-day window, not the calendar month"
+  },
+  {
+    "company": "bytedance",
+    "metric": "usd_pricing_published",
+    "note": "USD price found only in embedded JSON/markup"
+  },
+  {
+    "company": "kuaishou",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 0, client kept 0, dropped 0"
+  },
+  {
+    "company": "kuaishou",
+    "metric": "wikipedia_en_pageviews",
+    "note": ""
+  },
+  {
+    "company": "kuaishou",
+    "metric": "github_stars_total",
+    "note": "no verified GitHub org"
+  },
+  {
+    "company": "kuaishou",
+    "metric": "hf_model_downloads_30d",
+    "note": "no official Hugging Face org"
+  },
+  {
+    "company": "kuaishou",
+    "metric": "usd_pricing_published",
+    "note": "USD price found only in embedded JSON/markup"
+  },
+  {
+    "company": "alibaba",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 11, client kept 11, dropped 0; alias is a common word or product name; value is an upper bound"
+  },
+  {
+    "company": "alibaba",
+    "metric": "wikipedia_en_pageviews",
+    "note": ""
+  },
+  {
+    "company": "alibaba",
+    "metric": "github_stars_total",
+    "note": "473 non-fork repos (truncated at 500)"
+  },
+  {
+    "company": "alibaba",
+    "metric": "hf_model_downloads_30d",
+    "note": "471 models; rolling 30-day window, not the calendar month"
+  },
+  {
+    "company": "alibaba",
+    "metric": "usd_pricing_published",
+    "note": "no prices of any currency in server HTML; page is script-rendered, cannot confirm"
+  },
+  {
+    "company": "shengshu",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 0, client kept 0, dropped 0; narrow alias; value is a lower bound"
+  },
+  {
+    "company": "shengshu",
+    "metric": "wikipedia_en_pageviews",
+    "note": "no English Wikipedia article found"
+  },
+  {
+    "company": "shengshu",
+    "metric": "github_stars_total",
+    "note": "no verified GitHub org"
+  },
+  {
+    "company": "shengshu",
+    "metric": "hf_model_downloads_30d",
+    "note": "no official Hugging Face org"
+  },
+  {
+    "company": "shengshu",
+    "metric": "usd_pricing_published",
+    "note": "USD price found only in embedded JSON/markup"
+  },
+  {
+    "company": "kunlun",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 0, client kept 0, dropped 0; alias is a common word or product name; value is an upper bound"
+  },
+  {
+    "company": "kunlun",
+    "metric": "wikipedia_en_pageviews",
+    "note": "no English Wikipedia article found"
+  },
+  {
+    "company": "kunlun",
+    "metric": "github_stars_total",
+    "note": "37 non-fork repos"
+  },
+  {
+    "company": "kunlun",
+    "metric": "hf_model_downloads_30d",
+    "note": "81 models; rolling 30-day window, not the calendar month"
+  },
+  {
+    "company": "kunlun",
+    "metric": "usd_pricing_published",
+    "note": "no official pricing page identified"
+  },
+  {
+    "company": "kingsoft",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 0, client kept 0, dropped 0"
+  },
+  {
+    "company": "kingsoft",
+    "metric": "wikipedia_en_pageviews",
+    "note": "article title resolved to \"Kingsoft Office Software\""
+  },
+  {
+    "company": "kingsoft",
+    "metric": "github_stars_total",
+    "note": "no verified GitHub org"
+  },
+  {
+    "company": "kingsoft",
+    "metric": "hf_model_downloads_30d",
+    "note": "no official Hugging Face org"
+  },
+  {
+    "company": "kingsoft",
+    "metric": "usd_pricing_published",
+    "note": "no prices of any currency in server HTML; page is script-rendered, cannot confirm"
+  },
+  {
+    "company": "iflytek",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 0, client kept 0, dropped 0"
+  },
+  {
+    "company": "iflytek",
+    "metric": "wikipedia_en_pageviews",
+    "note": ""
+  },
+  {
+    "company": "iflytek",
+    "metric": "github_stars_total",
+    "note": "60 non-fork repos"
+  },
+  {
+    "company": "iflytek",
+    "metric": "hf_model_downloads_30d",
+    "note": "1 models; rolling 30-day window, not the calendar month"
+  },
+  {
+    "company": "iflytek",
+    "metric": "usd_pricing_published",
+    "note": "no official pricing page identified"
+  },
+  {
+    "company": "agibot",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 0, client kept 0, dropped 0"
+  },
+  {
+    "company": "agibot",
+    "metric": "wikipedia_en_pageviews",
+    "note": ""
+  },
+  {
+    "company": "agibot",
+    "metric": "github_stars_total",
+    "note": "no verified GitHub org"
+  },
+  {
+    "company": "agibot",
+    "metric": "hf_model_downloads_30d",
+    "note": "no official Hugging Face org"
+  },
+  {
+    "company": "agibot",
+    "metric": "usd_pricing_published",
+    "note": "no official pricing page identified"
+  },
+  {
+    "company": "ubtech",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 1, client kept 1, dropped 0"
+  },
+  {
+    "company": "ubtech",
+    "metric": "wikipedia_en_pageviews",
+    "note": ""
+  },
+  {
+    "company": "ubtech",
+    "metric": "github_stars_total",
+    "note": "no verified GitHub org"
+  },
+  {
+    "company": "ubtech",
+    "metric": "hf_model_downloads_30d",
+    "note": "no official Hugging Face org"
+  },
+  {
+    "company": "ubtech",
+    "metric": "usd_pricing_published",
+    "note": "no official pricing page identified"
+  },
+  {
+    "company": "stepfun-co",
+    "metric": "hn_story_mentions",
+    "note": "1 queries; server matched 0, client kept 0, dropped 0"
+  },
+  {
+    "company": "stepfun-co",
+    "metric": "wikipedia_en_pageviews",
+    "note": ""
+  },
+  {
+    "company": "stepfun-co",
+    "metric": "github_stars_total",
+    "note": "33 non-fork repos"
+  },
+  {
+    "company": "stepfun-co",
+    "metric": "hf_model_downloads_30d",
+    "note": "54 models; rolling 30-day window, not the calendar month"
+  },
+  {
+    "company": "stepfun-co",
+    "metric": "usd_pricing_published",
+    "note": "no official pricing page identified"
+  }
+]

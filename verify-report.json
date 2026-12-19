@@ -1,0 +1,211 @@
+{
+  "generated_at": "2026-12-18T02:11:24.958Z",
+  "month": "2026-11",
+  "sample_size": 20,
+  "seed": 7,
+  "counts": {
+    "pass": 20
+  },
+  "results": [
+    {
+      "company": "minimax-co",
+      "metric": "hn_story_mentions",
+      "stored_value": "15",
+      "fresh_value": "15",
+      "source_url": "https://hn.algolia.com/api/v1/search?query=MiniMax&tags=story&typoTolerance=false&numericFilters=created_at_i%3E%3D1793491200%2Ccreated_at_i%3C1796083200&hitsPerPage=1000",
+      "verdict": "pass",
+      "detail": "exact",
+      "fresh_note": "1 queries; server matched 20, client kept 15, dropped 5; alias is a common word or product name; value is an upper bound"
+    },
+    {
+      "company": "sensetime",
+      "metric": "wikipedia_en_pageviews",
+      "stored_value": "1180",
+      "fresh_value": "1180",
+      "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/SenseTime/daily/20261101/20261130",
+      "verdict": "pass",
+      "detail": "diff 0.00%",
+      "fresh_note": ""
+    },
+    {
+      "company": "sensetime",
+      "metric": "hf_model_downloads_30d",
+      "stored_value": "17152",
+      "fresh_value": "17152",
+      "source_url": "https://huggingface.co/api/models?author=SenseTime&limit=1000",
+      "verdict": "pass",
+      "detail": "diff 0.0%",
+      "fresh_note": "5 models; rolling 30-day window, not the calendar month"
+    },
+    {
+      "company": "bytedance",
+      "metric": "wikipedia_en_pageviews",
+      "stored_value": "29714",
+      "fresh_value": "29714",
+      "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/ByteDance/daily/20261101/20261130",
+      "verdict": "pass",
+      "detail": "diff 0.00%",
+      "fresh_note": ""
+    },
+    {
+      "company": "sensetime",
+      "metric": "hn_story_mentions",
+      "stored_value": "0",
+      "fresh_value": "0",
+      "source_url": "https://hn.algolia.com/api/v1/search?query=SenseTime&tags=story&typoTolerance=false&numericFilters=created_at_i%3E%3D1793491200%2Ccreated_at_i%3C1796083200&hitsPerPage=1000",
+      "verdict": "pass",
+      "detail": "exact",
+      "fresh_note": "1 queries; server matched 0, client kept 0, dropped 0"
+    },
+    {
+      "company": "shengshu",
+      "metric": "usd_pricing_published",
+      "stored_value": "yes",
+      "fresh_value": "yes",
+      "source_url": "https://www.vidu.com/pricing",
+      "verdict": "pass",
+      "detail": "same enum value",
+      "fresh_note": "USD price found only in embedded JSON/markup"
+    },
+    {
+      "company": "mthreads",
+      "metric": "github_stars_total",
+      "stored_value": "5499",
+      "fresh_value": "5500",
+      "source_url": "https://api.github.com/orgs/MooreThreads/repos?per_page=100&type=public&page=1",
+      "verdict": "pass",
+      "detail": "stored 5499, now 5500",
+      "fresh_note": "54 non-fork repos"
+    },
+    {
+      "company": "stepfun-co",
+      "metric": "github_stars_total",
+      "stored_value": "19729",
+      "fresh_value": "19733",
+      "source_url": "https://api.github.com/orgs/stepfun-ai/repos?per_page=100&type=public&page=1",
+      "verdict": "pass",
+      "detail": "stored 19729, now 19733",
+      "fresh_note": "33 non-fork repos"
+    },
+    {
+      "company": "iflytek",
+      "metric": "hf_model_downloads_30d",
+      "stored_value": "0",
+      "fresh_value": "0",
+      "source_url": "https://huggingface.co/api/models?author=iFlytekOpenSource&limit=1000",
+      "verdict": "pass",
+      "detail": "both zero",
+      "fresh_note": "1 models; rolling 30-day window, not the calendar month"
+    },
+    {
+      "company": "bytedance",
+      "metric": "hf_model_downloads_30d",
+      "stored_value": "1439044",
+      "fresh_value": "1449412",
+      "source_url": "https://huggingface.co/api/models?author=ByteDance&limit=1000",
+      "verdict": "pass",
+      "detail": "diff 0.7%",
+      "fresh_note": "57 models; rolling 30-day window, not the calendar month"
+    },
+    {
+      "company": "ubtech",
+      "metric": "hn_story_mentions",
+      "stored_value": "1",
+      "fresh_value": "1",
+      "source_url": "https://hn.algolia.com/api/v1/search?query=UBTECH&tags=story&typoTolerance=false&numericFilters=created_at_i%3E%3D1793491200%2Ccreated_at_i%3C1796083200&hitsPerPage=1000",
+      "verdict": "pass",
+      "detail": "exact",
+      "fresh_note": "1 queries; server matched 1, client kept 1, dropped 0"
+    },
+    {
+      "company": "iflytek",
+      "metric": "hn_story_mentions",
+      "stored_value": "0",
+      "fresh_value": "0",
+      "source_url": "https://hn.algolia.com/api/v1/search?query=iFLYTEK&tags=story&typoTolerance=false&numericFilters=created_at_i%3E%3D1793491200%2Ccreated_at_i%3C1796083200&hitsPerPage=1000",
+      "verdict": "pass",
+      "detail": "exact",
+      "fresh_note": "1 queries; server matched 0, client kept 0, dropped 0"
+    },
+    {
+      "company": "stepfun-co",
+      "metric": "wikipedia_en_pageviews",
+      "stored_value": "2008",
+      "fresh_value": "2008",
+      "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/StepFun/daily/20261101/20261130",
+      "verdict": "pass",
+      "detail": "diff 0.00%",
+      "fresh_note": ""
+    },
+    {
+      "company": "bytedance",
+      "metric": "hn_story_mentions",
+      "stored_value": "3",
+      "fresh_value": "3",
+      "source_url": "https://hn.algolia.com/api/v1/search?query=ByteDance&tags=story&typoTolerance=false&numericFilters=created_at_i%3E%3D1793491200%2Ccreated_at_i%3C1796083200&hitsPerPage=1000",
+      "verdict": "pass",
+      "detail": "exact",
+      "fresh_note": "1 queries; server matched 4, client kept 3, dropped 1"
+    },
+    {
+      "company": "alibaba",
+      "metric": "github_stars_total",
+      "stored_value": "881858",
+      "fresh_value": "881870",
+      "source_url": "https://api.github.com/orgs/alibaba/repos?per_page=100&type=public&page=1",
+      "verdict": "pass",
+      "detail": "stored 881858, now 881870",
+      "fresh_note": "473 non-fork repos; truncated at 500"
+    },
+    {
+      "company": "mthreads",
+      "metric": "wikipedia_en_pageviews",
+      "stored_value": "4294",
+      "fresh_value": "4294",
+      "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Moore_Threads/daily/20261101/20261130",
+      "verdict": "pass",
+      "detail": "diff 0.00%",
+      "fresh_note": ""
+    },
+    {
+      "company": "moonshot",
+      "metric": "hn_story_mentions",
+      "stored_value": "2",
+      "fresh_value": "2",
+      "source_url": "https://hn.algolia.com/api/v1/search?query=Moonshot&tags=story&typoTolerance=false&numericFilters=created_at_i%3E%3D1793491200%2Ccreated_at_i%3C1796083200&hitsPerPage=1000",
+      "verdict": "pass",
+      "detail": "exact",
+      "fresh_note": "1 queries; server matched 2, client kept 2, dropped 0; alias is a common word or product name; value is an upper bound"
+    },
+    {
+      "company": "dji",
+      "metric": "github_stars_total",
+      "stored_value": "8761",
+      "fresh_value": "8761",
+      "source_url": "https://api.github.com/orgs/dji-sdk/repos?per_page=100&type=public&page=1",
+      "verdict": "pass",
+      "detail": "stored 8761, now 8761",
+      "fresh_note": "51 non-fork repos; org covers only part of the company"
+    },
+    {
+      "company": "kunlun",
+      "metric": "hf_model_downloads_30d",
+      "stored_value": "122959",
+      "fresh_value": "122287",
+      "source_url": "https://huggingface.co/api/models?author=Skywork&limit=1000",
+      "verdict": "pass",
+      "detail": "diff 0.5%",
+      "fresh_note": "81 models; rolling 30-day window, not the calendar month"
+    },
+    {
+      "company": "tencent",
+      "metric": "github_stars_total",
+      "stored_value": "603023",
+      "fresh_value": "603087",
+      "source_url": "https://api.github.com/orgs/Tencent/repos?per_page=100&type=public&page=1",
+      "verdict": "pass",
+      "detail": "stored 603023, now 603087",
+      "fresh_note": "330 non-fork repos"
+    }
+  ]
+}
