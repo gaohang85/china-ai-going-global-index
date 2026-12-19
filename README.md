@@ -68,9 +68,10 @@ authoritative and the difference is recorded as errata on the issue page.
 ## What is not in this repository
 
 - The 25 archived HTML snapshots of official company pages (and their `.sha256`
-  sidecars) that back the `usd_pricing_published` rows. `manifest.json` still
-  lists them; they stay with the issue archive on the main site and are not
-  redistributed here.
+  sidecars) behind `usd_pricing_published`. `manifest.json` still lists them;
+  they stay with the issue archive on the main site and are not redistributed
+  here. 12 of them back a published row, the other 13 come from an earlier run
+  that no published row uses.
 - The entity mapping file `companies.json`, the charts and the rendered issue
   page. They are published on the issue page.
 
@@ -78,9 +79,9 @@ authoritative and the difference is recorded as errata on the issue page.
 
 - The Hacker News count is sparse: in the 2026-11 window 9 of 20 aliases are 0,
   so it separates companies poorly and is one column among five.
-- 13 of the 20 `usd_pricing_published` rows were judged from archived HTML
+- 12 of the 20 `usd_pricing_published` rows were judged from archived HTML
   snapshots that are not redistributed in this repository. Their value and
-  confidence are in `data.csv`, but those 13 rows cannot be recomputed from
+  confidence are in `data.csv`, but those 12 rows cannot be recomputed from
   this repository alone; the snapshot stays on the main site.
 - `hf_model_downloads_30d` is a rolling 30-day window, not the calendar month,
   so every row of that metric is marked `estimate`.
