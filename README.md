@@ -82,7 +82,14 @@ authoritative and the difference is recorded as errata on the issue page.
 - 12 of the 20 `usd_pricing_published` rows were judged from archived HTML
   snapshots that are not redistributed in this repository. Their value and
   confidence are in `data.csv`, but those 12 rows cannot be recomputed from
-  this repository alone; the snapshot stays on the main site.
+  this repository alone. The HTML snapshots those 12 rows depend on are
+  publicly downloadable from the issue archive on the main site at
+  <https://chinargzn.com/index/2026-11/raw/>, under the paths listed in
+  `manifest.json`, and their SHA-256 values are the ones recorded in
+  `manifest.json`; a row that cannot be recomputed inside this repository is
+  governed by the snapshot published on the main site. The snapshot behind the
+  DJI entry in `dataCorrections` of `manifest.json` is on the main site as
+  well.
 - `hf_model_downloads_30d` is a rolling 30-day window, not the calendar month,
   so every row of that metric is marked `estimate`.
 - `usd_pricing_published` is a documentation check, not an availability check.
