@@ -4,7 +4,10 @@ External dataset package for issue 2026-11 of the China AI Going Global Index,
 published by 智见小Z / 智见时代（沈阳）科技有限责任公司.
 
 Issue page: <https://chinargzn.com/index/2026-11/>
-DOI: DOI pending
+DOI: [10.5281/zenodo.25403441](https://doi.org/10.5281/zenodo.25403441)
+Concept DOI (all versions): [10.5281/zenodo.25403440](https://doi.org/10.5281/zenodo.25403440)
+
+Cite as: 智见小Z. (2026). China AI Going Global Index - issue 2026-11 (external dataset package) (Version 1.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25403441
 
 This is not a ranking and it does not score anything. There is no composite
 score, no weighting and no ordinal position. The issue records what changed
@@ -118,7 +121,7 @@ Hub API and the official company pages. Every row names its own source in
 本仓库是《中国 AI 出海指数》2026-11 期的外部数据包：20 家公司、5 个指标、
 共 100 行。不是排名，不评分，没有综合得分。Hacker News 数值稀疏（2026-11
 有 9/20 个别名为 0）。校验方法见上文 How to verify；复核以存档为准。许可为
-CC BY 4.0，上游数据源保留各自条款。DOI 一栏暂为 DOI pending。
+CC BY 4.0，上游数据源保留各自条款。DOI：10.5281/zenodo.25403441（概念 DOI 10.5281/zenodo.25403440）。
 
 ## Attribution
 
